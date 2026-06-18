@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "My2ndProject.app"
-               BlueprintName = "My2ndProject"
-               ReferencedContainer = "container:My2ndProject.xcodeproj">
+               BuildableName = "react-native.app"
+               BlueprintName = "react-native"
+               ReferencedContainer = "container:react-native.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -28,16 +28,6 @@
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
       <Testables>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "My2ndProjectTests.xctest"
-               BlueprintName = "My2ndProjectTests"
-               ReferencedContainer = "container:My2ndProject.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction
@@ -55,9 +45,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "My2ndProject.app"
-            BlueprintName = "My2ndProject"
-            ReferencedContainer = "container:My2ndProject.xcodeproj">
+            BuildableName = "react-native.app"
+            BlueprintName = "react-native"
+            ReferencedContainer = "container:react-native.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +62,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "My2ndProject.app"
-            BlueprintName = "My2ndProject"
-            ReferencedContainer = "container:My2ndProject.xcodeproj">
+            BuildableName = "react-native.app"
+            BlueprintName = "react-native"
+            ReferencedContainer = "container:react-native.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

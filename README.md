@@ -51,6 +51,7 @@ npm run android
 ### Useful CLI flags
 
 - **iOS device name**: `npx react-native run-ios --simulator "iPhone 16"`
+- **iOS scheme / Xcode**: Workspace is `ios/react-native.xcworkspace` (scheme `react-native`). If the CLI picks the wrong scheme, use `npx react-native run-ios --scheme react-native`.
 - **Android variant**: `npx react-native run-android --mode release` (when configured)
 - **Reset Metro cache**: `npx react-native start --reset-cache`
 
